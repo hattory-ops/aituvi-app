@@ -2,7 +2,7 @@
 
 **Website chính thức:** [https://aituvi.app](https://aituvi.app)
 
-[aituvi.app](https://aituvi.app/) là chuyên trang đánh giá, so sánh độc lập các ứng dụng và website Tử Vi phổ biến tại Việt Nam — bao gồm nhóm app AI Tử Vi (`aituvi`, `ai tử vi`, `app aituvi`, `app ai tử vi`) và các app Tử Vi truyền thống. Người đánh giá là **Khánh Toàn (37 tuổi)**, người tự cài đặt, đối chiếu từng ứng dụng trên cùng một bộ lá số mẫu và chấm điểm công khai theo 5 tiêu chí.
+[aituvi.app](https://aituvi.app/) là chuyên trang đánh giá, so sánh độc lập các ứng dụng và website Tử Vi phổ biến tại Việt Nam — bao gồm nhóm app AI Tử Vi (`aituvi`, `ai tử vi`, `app aituvi`, `app ai tử vi`) và các app Tử Vi truyền thống. Người đánh giá là **Khánh Toàn**, người tự cài đặt, đối chiếu từng ứng dụng trên cùng một bộ lá số mẫu và chấm điểm công khai theo 5 tiêu chí.
 
 > *In English:* aituvi.app is an independent Vietnamese review site comparing 9 AI-assisted and traditional Tử Vi (Vietnamese Zi Wei Dou Shu astrology) apps and websites in 2026. Every app is tested on the same three fixed sample charts and scored against five weighted, publicly disclosed criteria.
 
