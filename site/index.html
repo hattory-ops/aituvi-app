@@ -630,8 +630,8 @@ function ctaFor(r){
 function renderCompare(){
   var picked=rows.filter(function(r){return r.querySelector(".cmp").checked});
   if(picked.length!==2){outBox.className="card";outBox.innerHTML="";
-    hint.textContent=picked.length===1?"Đã chọn 1 app, tick thêm 1 app nữa để so sánh.":"Tick 2 ô “So sánh” để đối đầu trực tiếp.";return}
-  hint.textContent="Đang so sánh 2 app bạn đã chọn.";
+    hint.textContent=picked.length===1?"Đã chọn 1 ứng dụng, vui lòng chọn thêm 1 ứng dụng nữa để so sánh.":"Chọn 2 ô “So sánh” để đối chiếu trực tiếp.";return}
+  hint.textContent="Đang đối chiếu 2 ứng dụng đã chọn.";
   g("compare_apps",{app_a:picked[0].getAttribute("data-name"),app_b:picked[1].getAttribute("data-name")});
   var A=picked[0],B=picked[1];
   var ca=A.getAttribute("data-c").split(",").map(Number),cb=B.getAttribute("data-c").split(",").map(Number);
@@ -646,7 +646,7 @@ function renderCompare(){
 }
 rows.forEach(function(r){r.querySelector(".cmp").addEventListener("change",function(e){
   var picked=rows.filter(function(x){return x.querySelector(".cmp").checked});
-  if(picked.length>2){e.target.checked=false;hint.textContent="Chỉ so sánh tối đa 2 app một lúc, bỏ tick một app trước nhé.";return}
+  if(picked.length>2){e.target.checked=false;hint.textContent="Chỉ so sánh tối đa 2 ứng dụng cùng lúc; vui lòng bỏ chọn một ứng dụng trước.";return}
   renderCompare();
 })});
 var answers={};
@@ -666,7 +666,7 @@ var apps={
 };
 document.getElementById("quizBtn").addEventListener("click",function(){
   var res=document.getElementById("quizResult");
-  if(Object.keys(answers).length<5){res.innerHTML="<strong>Bạn trả lời đủ 5 câu nhé</strong>, còn "+(5-Object.keys(answers).length)+" câu chưa chọn.";res.className="price show";return}
+  if(Object.keys(answers).length<5){res.innerHTML="<strong>Vui lòng hoàn tất đủ 5 câu hỏi</strong> (còn "+(5-Object.keys(answers).length)+" câu chưa chọn).";res.className="price show";return}
   var s={thaiam:0,cohoc:0,lichviet:0,menthu:0,antuvi:0};
   if(answers[0]==="van"){s.thaiam+=3;s.lichviet+=1}
   if(answers[0]==="luan"){s.thaiam+=2;s.antuvi+=2}
