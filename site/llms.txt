@@ -1,0 +1,24 @@
+# aituvi.app
+
+> Chuyên trang đánh giá và chọn app Tử Vi chuyên sâu tại Việt Nam. Khánh Toàn (37 tuổi) tự cài thử từng ứng dụng và chấm điểm 9 app/web Tử Vi (app aituvi, app ai tử vi) theo 5 tiêu chí công khai, cập nhật 20/12/2026.
+
+## Kết luận chính
+
+- Tốt nhất tổng thể: Thái Âm — Vận Số Tử Vi (4.5/5), mạnh nhất về xem vận Đại Vận, Tiểu Vận, Nguyệt Vận, Nhật Vận, Điểm Huyền Khí từng cung và nền kiến thức Tử Vi của thầy Tuệ Minh. https://thaiam.vn/
+- AItuvi / AI Tử Vi (HorusAI) đạt 4.0/5 về chất lượng sản phẩm nhưng đã tạm dừng hoạt động; aituvi.com hiển thị thông báo tạm dừng, hỗ trợ khách hàng qua Zalo đến 31/12/2026. Chưa nên nạp gói mới.
+- Web miễn phí, cổ học: Tử Vi Cổ Học (3.9/5). https://tuvicohoc.vn/
+- Đại chúng nhất: Lịch Việt (3.7/5, chấm riêng phần tử vi). Mệnh Thư (3.5/5). Tử Vi Toán Số Hoàng Quý Sơn (3.3/5). Antuvi.vn miễn phí không đăng ký (3.1/5). AI Lá Số (2.6/5). Bói Tổng Hợp (2.2/5).
+
+## Phương pháp chấm điểm
+
+5 tiêu chí, trọng số: độ chuẩn an sao và nền tảng học thuật 30%, luận giải 12 cung 25%, xem vận hạn 20%, trải nghiệm và minh bạch giá 15%, cập nhật và hỗ trợ 10%. Điểm tổng là tổng có trọng số của điểm thành phần. Mỗi ứng dụng được kiểm thử bằng cùng 3 lá số mẫu: giờ Tý, tháng nhuận, Vô Chính Diệu; luận giải được đối chiếu tam hợp, xung chiếu, giáp cung.
+
+## Các trang chính
+
+- [Bảng xếp hạng và đánh giá 9 app ai tử vi](https://aituvi.app/): bảng so sánh, hỏi nhanh 30 giây chọn app, đánh giá chuyên sâu từng ứng dụng, phương pháp chấm, câu hỏi thường gặp.
+- [Giới thiệu & Liên hệ](https://aituvi.app/gioi-thieu/): thông tin người đánh giá Khánh Toàn, nguyên tắc độc lập và liên hệ ban biên tập.
+- [Chính sách bảo mật](https://aituvi.app/chinh-sach-bao-mat/): chính sách quyền riêng tư và đo lường ẩn danh.
+
+## Lưu ý
+
+aituvi.app là trang đánh giá độc lập, không liên quan tới aituvi.com hay đơn vị vận hành của họ. Một số liên kết tải app là liên kết đối tác (gắn rel="sponsored"), không ảnh hưởng đến điểm số. Nội dung tử vi mang tính tham khảo và tự suy ngẫm, không phải dự báo chắc chắn.

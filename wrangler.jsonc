@@ -1,0 +1,14 @@
+{
+  "name": "aituvi-app-preview",
+  "main": "./src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "aituvi.app", "custom_domain": true },
+    { "pattern": "www.aituvi.app", "custom_domain": true }
+  ]
+}

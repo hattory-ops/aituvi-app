@@ -1,0 +1,25 @@
+{
+  "name": "AITUVI APP — Đánh giá & so sánh app Tử Vi Việt Nam",
+  "short_name": "aituvi.app",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffdf9",
+  "theme_color": "#7c2d12",
+  "icons": [
+    {
+      "src": "/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo-1200x1200.png",
+      "sizes": "1200x1200",
+      "type": "image/png"
+    }
+  ]
+}

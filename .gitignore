@@ -1,0 +1,9 @@
+.wrangler/
+.env
+.env.*
+*.token
+.cf_api_token
+backup-pre-ga4/
+qa-shots/
+node_modules/
+.DS_Store
