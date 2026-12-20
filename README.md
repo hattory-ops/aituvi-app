@@ -11,7 +11,7 @@
 | Hạng | App / Web | Nền tảng | Điểm | Mạnh nhất ở |
 |---|---|---|---|---|
 | 1 | Thái Âm — Vận Số Tử Vi | thaiam.vn · iOS & Android | **4.5/5** | Xem vận Đại/Tiểu/Nguyệt/Nhật, Điểm Huyền Khí, kiến thức Tử Vi của thầy Tuệ Minh |
-| 2 | AItuvi / AI Tử Vi (HorusAI) — *đã tạm dừng hoạt động* | aituvi.com · Web + App | **4.0/5** | Chất lượng sản phẩm cao, nhưng đã tạm dừng hoạt động |
+| 2 | AItuvi / AI Tử Vi (HorusAI) — *đã tạm dừng hoạt động* | aituvi.com · Web + App | **4.2/5** | Chất lượng sản phẩm cao, nhưng đã tạm dừng hoạt động |
 | 3 | Tử Vi Cổ Học | tuvicohoc.vn · Web | **3.9/5** | An sao theo cổ thư chuẩn, tra cứu học thuật |
 | 4 | Lịch Việt — Lịch Vạn Niên & Tử Vi | iOS & Android | **3.7/5** | Đại chúng nhất Việt Nam; module Tử Vi dùng hằng ngày |
 | 5 | Mệnh Thư: Tử Vi & Bát Tự | Android | **3.5/5** | Bốn môn trong một app: Tử Vi, Bát Tự, Hà Lạc, Kinh Dịch |
