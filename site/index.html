@@ -723,6 +723,7 @@ if(lb&&typeof lb.showModal==="function"){
 (function(){
 "use strict";
 var K=["utm_source","utm_medium","utm_campaign","utm_content","utm_term","utm_id","gclid"],SK="aituvi_utm_v1",P={};
+var SUBS=[["af_sub1","utm_source"],["af_sub2","utm_campaign"],["af_sub3","utm_term"],["af_sub4","utm_content"],["af_sub5","gclid"]];
 function rd(){try{return JSON.parse(sessionStorage.getItem(SK)||"{}")||{}}catch(_){return {}}}
 function wr(o){try{sessionStorage.setItem(SK,JSON.stringify(o))}catch(_){}}
 try{
@@ -732,20 +733,35 @@ try{
 }catch(_){P=rd()}
 function v(k){var x=P[k];return x==null?"":String(x)}
 function ads(){return v("utm_source").toLowerCase()==="google"||v("utm_medium").toLowerCase()==="cpc"||!!v("gclid")}
+function subs(u){SUBS.forEach(function(m){if(v(m[1]))u.searchParams.set(m[0],v(m[1]))})}
 function fix(a){
   try{
     if(!a||!a.href)return;
-    var h=(a.hostname||"").toLowerCase(),u,i;
-    if(h==="thaiam.onelink.me"){
+    var h=(a.hostname||"").toLowerCase(),u,i,orig=a.getAttribute("data-l2-orig");
+    if(!orig&&(h==="thaiam.vn"||h==="www.thaiam.vn")){orig=a.href;a.setAttribute("data-l2-orig",orig)}
+    if(orig){
+      u=new URL(orig);
+      if(!a.hasAttribute("data-l2-pl"))a.setAttribute("data-l2-pl",u.searchParams.get("utm_content")||"");
+      if(ads()){
+        for(i=0;i<6;i++)u.searchParams.delete(K[i]);
+        K.forEach(function(k){if(v(k))u.searchParams.set(k,v(k))});
+        u.searchParams.set("ref_site","aituvi.app");
+      }
+      var dest=u.href,pl=a.getAttribute("data-l2-pl")||"site";
+      if(pl.indexOf("web_")===0)pl=pl.slice(4);
+      var w=new URL("https://thaiam.onelink.me/Bc6u");
+      w.searchParams.set("pid","aituvi_app");
+      w.searchParams.set("c","review_2026");
+      w.searchParams.set("af_adset","web_"+(pl||"site"));
+      w.searchParams.set("af_force_transparent","true");
+      w.searchParams.set("af_android_url",dest);
+      w.searchParams.set("af_ios_url",dest);
+      w.searchParams.set("af_web_dp",dest);
+      subs(w);
+      if(w.href!==a.href)a.href=w.href;
+    }else if(h==="thaiam.onelink.me"){
       u=new URL(a.href);
-      [["af_sub1","utm_source"],["af_sub2","utm_campaign"],["af_sub3","utm_term"],["af_sub4","utm_content"],["af_sub5","gclid"]].forEach(function(m){if(v(m[1]))u.searchParams.set(m[0],v(m[1]))});
-      if(u.href!==a.href)a.href=u.href;
-    }else if((h==="thaiam.vn"||h==="www.thaiam.vn")&&ads()){
-      u=new URL(a.href);
-      if(!a.hasAttribute("data-l2-pl")){a.setAttribute("data-l2-pl",u.searchParams.get("utm_content")||"")}
-      for(i=0;i<6;i++)u.searchParams.delete(K[i]);
-      K.forEach(function(k){if(v(k))u.searchParams.set(k,v(k))});
-      u.searchParams.set("ref_site","aituvi.app");
+      subs(u);
       if(u.href!==a.href)a.href=u.href;
     }
   }catch(_){}
