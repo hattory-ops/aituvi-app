@@ -38,6 +38,14 @@ Mỗi ứng dụng được kiểm thử trên cùng **3 lá số mẫu cố đ�
 - [Giới thiệu & Liên hệ — về người đánh giá Khánh Toàn](https://aituvi.app/gioi-thieu/)
 - [Chính sách bảo mật](https://aituvi.app/chinh-sach-bao-mat/)
 
+## Chuyên mục Kiến thức Tử Vi
+
+Ngoài bảng xếp hạng, [aituvi.app](https://aituvi.app/) còn có [chuyên mục Kiến thức Tử Vi](https://aituvi.app/kien-thuc/) với các bài giải thích ngắn gọn, dễ tra cứu cho người mới lẫn người đã xem lá số. Ba bài trụ cột:
+
+- [An sao Tử Vi là gì? Cách lập lá số từ ngày giờ sinh](https://aituvi.app/kien-thuc/an-sao-tu-vi/)
+- [Tử vi 2027 theo lá số: Tam Tai, sao hạn và vận năm Đinh Mùi](https://aituvi.app/kien-thuc/tu-vi-2027/)
+- [Xem tử vi online có chính xác không? Cách chọn nơi uy tín](https://aituvi.app/kien-thuc/xem-tu-vi-chinh-xac-uy-tin/)
+
 ## Kiến trúc kỹ thuật
 
 - **Static HTML/CSS/JS siêu nhẹ** không framework nặng (~21 KB gzip), tải nhanh trên Cloudflare Workers Static Assets.

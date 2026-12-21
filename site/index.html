@@ -275,6 +275,13 @@ dialog#lightbox .lb-close{margin-top:12px;width:100%}
   }
 }
 
+
+/* ===== mobile-kt-nav: hiện link Kiến thức trên header mobile trang chủ ===== */
+@media (max-width: 640px) {
+  header nav { display: flex; margin-left: auto; }
+  header nav a:not([href="/kien-thuc/"]) { display: none; }
+  header nav a[href="/kien-thuc/"] { font-size: 14px; padding: 7px 13px; border: 1px solid var(--line); background: #fff7ec; }
+}
 </style>
 </head>
 <body>
