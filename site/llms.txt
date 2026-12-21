@@ -19,6 +19,17 @@
 - [Giới thiệu & Liên hệ](https://aituvi.app/gioi-thieu/): thông tin người đánh giá Khánh Toàn, nguyên tắc độc lập và liên hệ ban biên tập.
 - [Chính sách bảo mật](https://aituvi.app/chinh-sach-bao-mat/): chính sách quyền riêng tư và đo lường ẩn danh.
 
+## Chuyên mục Kiến thức Tử Vi
+
+- [Kiến thức Tử Vi](https://aituvi.app/kien-thuc/): trang tổng hợp chuyên mục, gồm thư viện 18 bài viết về an sao, đọc và luận giải lá số, vận hạn và chọn nơi xem Tử Vi.
+- [An Sao Tử Vi là gì? Cách lập lá số từ ngày giờ sinh](https://aituvi.app/kien-thuc/an-sao-tu-vi/)
+- [Tử Vi Đẩu Số là gì? 12 cung, hệ sao và cách đọc lá số](https://aituvi.app/kien-thuc/tu-vi-dau-so/)
+- [Luận giải lá số Tử Vi trọn đời gồm những gì?](https://aituvi.app/kien-thuc/luan-giai-la-so-tu-vi/)
+- [Cách đọc lá số Tử Vi cho người mới: 7 bước dễ theo](https://aituvi.app/kien-thuc/cach-doc-la-so-tu-vi/)
+- [Xem Tử Vi online có chính xác không? Cách chọn nơi uy tín](https://aituvi.app/kien-thuc/xem-tu-vi-chinh-xac-uy-tin/)
+- [Tử Vi 2027 theo lá số: Tam Tai, sao hạn và vận năm Đinh Mùi](https://aituvi.app/kien-thuc/tu-vi-2027/)
+- 12 bài còn lại trong thư viện 18 bài (Tử Vi AI, Điểm Huyền Khí, thầy Tử Vi, giờ sinh, đại vận/tiểu vận/nguyệt vận, vợ chồng và hai lá số, Tứ Hóa, Miếu Vượng Đắc Hãm, cách cục, Nam phái/Bắc phái, thuật ngữ lá số, Tử Vi và Bát Tự) được liên kết từ https://aituvi.app/kien-thuc/ và liệt kê trong https://aituvi.app/sitemap.xml.
+
 ## Lưu ý
 
 aituvi.app là trang đánh giá độc lập, không liên quan tới aituvi.com hay đơn vị vận hành của họ. Một số liên kết tải app là liên kết đối tác (gắn rel="sponsored"), không ảnh hưởng đến điểm số. Nội dung tử vi mang tính tham khảo và tự suy ngẫm, không phải dự báo chắc chắn.

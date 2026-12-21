@@ -2,10 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aituvi.app/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://aituvi.app/og-image.png</image:loc></image:image>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-home-v2.png</image:loc></image:image>
     <image:image><image:loc>https://aituvi.app/assets/icons/thai-am.webp</image:loc></image:image>
     <image:image><image:loc>https://aituvi.app/assets/icons/aituvi.webp</image:loc></image:image>
     <image:image><image:loc>https://aituvi.app/assets/icons/tu-vi-co-hoc.webp</image:loc></image:image>
@@ -45,5 +45,138 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kien-thuc.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/an-sao-tu-vi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-an-sao-tu-vi.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/tu-vi-dau-so/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-tu-vi-dau-so.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/luan-giai-la-so-tu-vi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-luan-giai-la-so-tu-vi.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/cach-doc-la-so-tu-vi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-cach-doc-la-so-tu-vi.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/xem-tu-vi-chinh-xac-uy-tin/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-xem-tu-vi-chinh-xac-uy-tin.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/tu-vi-2027/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-tu-vi-2027.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/tu-vi-ai/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-tu-vi-ai.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/diem-huyen-khi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-diem-huyen-khi.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/thay-tu-vi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-thay-tu-vi.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/gio-sinh-lap-la-so/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-gio-sinh-lap-la-so.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/dai-van-tieu-van-nguyet-van/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-dai-van-tieu-van-nguyet-van.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/xem-tu-vi-vo-chong-hai-la-so/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-xem-tu-vi-vo-chong-hai-la-so.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/tu-hoa/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-tu-hoa.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/mieu-vuong-dac-ham/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-mieu-vuong-dac-ham.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/cach-cuc-tu-vi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-cach-cuc-tu-vi.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/nam-phai-bac-phai/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-nam-phai-bac-phai.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/thuat-ngu-la-so/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-thuat-ngu-la-so.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aituvi.app/kien-thuc/tu-vi-va-bat-tu/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-kt-tu-vi-va-bat-tu.png</image:loc></image:image>
   </url>
 </urlset>
