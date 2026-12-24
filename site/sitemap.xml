@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aituvi.app/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://aituvi.app/assets/og/og-home-v2.png</image:loc></image:image>
@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://aituvi.app/gioi-thieu/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -45,6 +45,14 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://aituvi.app/danh-gia/aituvi-horusai/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://aituvi.app/assets/og/og-danh-gia-aituvi-horusai.png</image:loc></image:image>
+    <image:image><image:loc>https://aituvi.app/assets/evidence/aituvi-com-2026-12-24.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aituvi.app/kien-thuc/</loc>
@@ -83,21 +91,21 @@
   </url>
   <url>
     <loc>https://aituvi.app/kien-thuc/xem-tu-vi-chinh-xac-uy-tin/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image><image:loc>https://aituvi.app/assets/og/og-kt-xem-tu-vi-chinh-xac-uy-tin.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://aituvi.app/kien-thuc/tu-vi-2027/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image><image:loc>https://aituvi.app/assets/og/og-kt-tu-vi-2027.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://aituvi.app/kien-thuc/tu-vi-ai/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image><image:loc>https://aituvi.app/assets/og/og-kt-tu-vi-ai.png</image:loc></image:image>
@@ -111,7 +119,7 @@
   </url>
   <url>
     <loc>https://aituvi.app/kien-thuc/thay-tu-vi/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://aituvi.app/assets/og/og-kt-thay-tu-vi.png</image:loc></image:image>

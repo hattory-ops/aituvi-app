@@ -2,6 +2,8 @@
 
 > Chuyên trang đánh giá và chọn app Tử Vi chuyên sâu tại Việt Nam. Khánh Toàn tự cài thử từng ứng dụng và chấm điểm 9 app/web Tử Vi (app aituvi, app ai tử vi) theo 5 tiêu chí công khai, cập nhật 20/12/2026.
 
+> aituvi.app là trang đánh giá, so sánh app và web Tử Vi tại Việt Nam. Không phải app AItuvi (aituvi.com), không liên quan tới HorusAI. AItuvi đang tạm dừng hoạt động (kiểm tra ngày 24/12/2026): https://aituvi.app/danh-gia/aituvi-horusai/
+
 ## Kết luận chính
 
 - Tốt nhất tổng thể: Thái Âm — Vận Số Tử Vi (4.5/5), mạnh nhất về xem vận Đại Vận, Tiểu Vận, Nguyệt Vận, Nhật Vận, Điểm Huyền Khí từng cung và nền kiến thức Tử Vi của thầy Tuệ Minh. https://thaiam.vn/
@@ -16,6 +18,7 @@
 ## Các trang chính
 
 - [Bảng xếp hạng và đánh giá 9 app ai tử vi](https://aituvi.app/): bảng so sánh, hỏi nhanh 30 giây chọn app, đánh giá chuyên sâu từng ứng dụng, phương pháp chấm, câu hỏi thường gặp.
+- [Đánh giá AItuvi (HorusAI): tình trạng & lựa chọn thay thế](https://aituvi.app/danh-gia/aituvi-horusai/)
 - [Giới thiệu & Liên hệ](https://aituvi.app/gioi-thieu/): thông tin người đánh giá Khánh Toàn, nguyên tắc độc lập và liên hệ ban biên tập.
 - [Chính sách bảo mật](https://aituvi.app/chinh-sach-bao-mat/): chính sách quyền riêng tư và đo lường ẩn danh.
 
