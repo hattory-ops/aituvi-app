@@ -315,6 +315,16 @@ dialog#lightbox .lb-close{margin-top:12px;width:100%}
   #fpTable tbody td::before { content: attr(data-label); font-weight: 700; color: var(--brand); font-size: 12.5px; text-transform: uppercase; letter-spacing: .03em; }
   #fpTable tbody td:first-child { font-weight: 800; color: var(--ink); }
 }
+
+/* ===== 2026-12-27: CTA store clarity (icon, tên app, rating thật, lợi ích) ===== */
+.store-meta{font-size:13px;color:var(--muted);margin:4px 0 6px;line-height:1.4}
+.store-meta strong{color:var(--ink)}
+.store-benefit{font-size:14px;color:var(--ink);margin:0 0 10px;line-height:1.45}
+.pick .btn.small{width:100%;justify-content:center;min-height:42px}
+.store-cta-box{display:flex;gap:12px;align-items:flex-start;background:#fff8ee;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0 10px}
+.store-cta-box img{width:48px;height:48px;border-radius:11px;flex:none;border:1px solid var(--line)}
+.store-cta-box .s-title{font-weight:800;font-size:15.5px;color:var(--ink);line-height:1.3}
+@media (max-width:480px){.store-cta-box{padding:11px 12px;gap:10px}.store-cta-box img{width:44px;height:44px}}
 </style>
 </head>
 <body>
@@ -333,7 +343,7 @@ dialog#lightbox .lb-close{margin-top:12px;width:100%}
 <section class="card verdict" aria-label="Kết luận nhanh">
 <p><strong>Kết luận nhanh:</strong> với người tìm <strong>app aituvi</strong> hay <strong>app ai tử vi</strong> để xem lá số và vận hạn nghiêm túc, lựa chọn hàng đầu là <strong>Thái Âm (4.5/5)</strong>. Ứng dụng này tiếp cận tử vi như một hệ thống: vận hạn nối trục Đại Vận, Tiểu Vận, Nguyệt Vận, Nhật Vận, có Điểm Huyền Khí từng cung, và nền kiến thức của thầy Tuệ Minh xử lý tốt những lá số khó. Ưu tiên <strong>miễn phí, thiên cổ học</strong> thì <strong>Tử Vi Cổ Học (3.9/5)</strong>; cần <strong>dùng thử nhanh, không đăng ký</strong> thì <strong>Antuvi.vn (3.1/5)</strong>. <strong>AItuvi (aituvi.com) đạt 4.2/5 về chất lượng nhưng đã tạm dừng hoạt động</strong>, vì vậy vẫn giữ hạng 2 kèm nhãn cảnh báo, và người dùng chưa nên nạp tiền vào thời điểm này.</p>
 <div class="picks">
-<div class="pick"><div class="tag">Tốt nhất tổng thể</div><div class="name"><img class="appicon" src="/assets/icons/thai-am.webp" width="40" height="40" alt="Icon ứng dụng Thái Âm — Vận Số Tử Vi" fetchpriority="low" decoding="async">Thái Âm · 4.5/5</div><div>Vận sâu nhất, luận có hệ thống. <a href="https://thaiam.vn/?utm_source=aituvi.app&utm_medium=referral&utm_campaign=review_2026&utm_content=tldr" target="_blank" rel="sponsored noopener">Dùng thử miễn phí →</a></div></div>
+<div class="pick"><div class="tag">Tốt nhất tổng thể · Hạng 1</div><div class="name"><img class="appicon" src="/assets/icons/thaiam-store.jpg" width="40" height="40" alt="Icon ứng dụng Tử Vi Thái Âm" fetchpriority="low" decoding="async">Tử Vi Thái Âm · 4.5/5</div><div class="store-meta"><strong>4.6★</strong> App Store (4.878) · <strong>4.6★</strong> Google Play (4.524)</div><p class="store-benefit">Thái Âm - Vận Số Tử Vi 2027: cài xong lập được lá số và xem luận giải tổng quan miễn phí.</p><a class="btn small" href="https://thaiam.onelink.me/Bc6u?pid=aituvi_app&amp;c=review_2026&amp;af_adset=tldr_store" data-app="Thái Âm" target="_blank" rel="sponsored noopener">Tải Tử Vi Thái Âm</a></div>
 <div class="pick"><div class="tag">Web miễn phí · Cổ học</div><div class="name"><img class="appicon" src="/assets/icons/tu-vi-co-hoc.webp" width="40" height="40" alt="Icon ứng dụng Tử Vi Cổ Học" fetchpriority="low" decoding="async">Tử Vi Cổ Học · 3.9/5</div><div>An sao chuẩn nhất để đối chiếu. <a href="https://tuvicohoc.vn/?utm_source=aituvi.app&utm_medium=referral&utm_campaign=review_2026&utm_content=tldr" target="_blank" rel="sponsored noopener">Mở web →</a></div></div>
 <div class="pick"><div class="tag">Miễn phí · Không đăng ký</div><div class="name"><img class="appicon" src="/assets/icons/antuvi.webp" width="40" height="40" alt="Icon ứng dụng Antuvi.vn" fetchpriority="low" decoding="async">Antuvi.vn · 3.1/5</div><div>Thử nhanh cho người mới. <a href="https://antuvi.vn/?utm_source=aituvi.app&utm_medium=referral&utm_campaign=review_2026&utm_content=tldr" target="_blank" rel="sponsored noopener">Mở web →</a></div></div>
 </div>
@@ -434,7 +444,8 @@ dialog#lightbox .lb-close{margin-top:12px;width:100%}
 <div class="shots" aria-label="Ảnh chụp màn hình Thái Âm"><figure><img src="/assets/shots/thai-am-1.webp" width="221" height="480" alt="Ảnh chụp màn hình chính thức từ App Store và Google Play của ứng dụng Thái Âm — Vận Số Tử Vi (1/3)" loading="lazy" decoding="async"></figure><figure><img src="/assets/shots/thai-am-2.webp" width="221" height="480" alt="Ảnh chụp màn hình chính thức từ App Store và Google Play của ứng dụng Thái Âm — Vận Số Tử Vi (2/3)" loading="lazy" decoding="async"></figure><figure><img src="/assets/shots/thai-am-3.webp" width="221" height="480" alt="Ảnh chụp màn hình chính thức từ App Store và Google Play của ứng dụng Thái Âm — Vận Số Tử Vi (3/3)" loading="lazy" decoding="async"></figure></div><p class="figcap">Ảnh chụp màn hình chính thức từ App Store và Google Play của ứng dụng Thái Âm — Vận Số Tử Vi. Bấm vào ảnh để phóng to.</p>
 <div class="price"><strong>Giá / miễn phí:</strong> Tải miễn phí, lập lá số và luận tổng quan miễn phí; luận chuyên sâu theo gói trả phí trong app. Ưu đãi riêng cho độc giả aituvi.app: đang trao đổi thêm với đơn vị phát hành. Trang này không đăng mã giảm giá chưa được kiểm chứng.</div>
 <p><strong>Hợp với ai:</strong> Người muốn một ứng dụng dùng hằng ngày để theo dõi vận hạn và ra quyết định, sẵn sàng trả phí cho chiều sâu thật.</p>
-<div class="cta-row"><a class="btn" href="https://thaiam.vn/?utm_source=aituvi.app&utm_medium=referral&utm_campaign=review_2026&utm_content=review" target="_blank" rel="sponsored noopener">Mở Thái Âm</a> <a class="btn ghost" href="https://thaiam.onelink.me/Bc6u?pid=aituvi_app&amp;c=review_2026&amp;af_adset=review_ios" data-app="Thái Âm" target="_blank" rel="sponsored noopener">App Store</a> <a class="btn ghost" href="https://thaiam.onelink.me/Bc6u?pid=aituvi_app&amp;c=review_2026&amp;af_adset=review_android" data-app="Thái Âm" target="_blank" rel="sponsored noopener">Google Play</a></div>
+<div class="store-cta-box"><img src="/assets/icons/thaiam-store.jpg" width="48" height="48" alt="Icon ứng dụng Tử Vi Thái Âm" loading="lazy" decoding="async"><div><div class="s-title">Tử Vi Thái Âm</div><div class="store-meta"><strong>4.6★</strong> App Store (4.878 đánh giá) · <strong>4.6★</strong> Google Play (4.524 đánh giá)</div><p class="store-benefit" style="margin-bottom:0">Thái Âm - Vận Số Tử Vi 2027: cài xong lập được lá số và xem luận giải tổng quan miễn phí.</p></div></div>
+<div class="cta-row"><a class="btn" href="https://thaiam.onelink.me/Bc6u?pid=aituvi_app&amp;c=review_2026&amp;af_adset=review_store" data-app="Thái Âm" target="_blank" rel="sponsored noopener">Tải Tử Vi Thái Âm</a> <a class="btn ghost" href="https://thaiam.onelink.me/Bc6u?pid=aituvi_app&amp;c=review_2026&amp;af_adset=review_ios" data-app="Thái Âm" target="_blank" rel="sponsored noopener">App Store</a> <a class="btn ghost" href="https://thaiam.onelink.me/Bc6u?pid=aituvi_app&amp;c=review_2026&amp;af_adset=review_android" data-app="Thái Âm" target="_blank" rel="sponsored noopener">Google Play</a></div>
 </div></details>
 <details class="review">
 <summary><span class="rank">#2</span><img class="appicon stopped" src="/assets/icons/aituvi.webp" width="44" height="44" alt="Icon ứng dụng AItuvi / AI Tử Vi (HorusAI)" loading="lazy" decoding="async"><h3 class="appname">AItuvi / AI Tử Vi (HorusAI) <span class="badge-stop">ĐÃ TẠM DỪNG</h3></span><span class="score">4.2/5</span><span class="hint">Mở đánh giá ↓</span></summary>
@@ -773,7 +784,7 @@ if(lb&&typeof lb.showModal==="function"){
 <script>
 (function(){
 "use strict";
-var K=["utm_source","utm_medium","utm_campaign","utm_content","utm_term","utm_id","gclid"],SK="aituvi_utm_v1",P={};
+var K=["utm_source","utm_medium","utm_campaign","utm_content","utm_term","utm_id","gclid","gbraid","wbraid"],SK="aituvi_utm_v1",P={};
 var SUBS=[["af_sub1","utm_source"],["af_sub2","utm_campaign"],["af_sub3","utm_term"],["af_sub4","utm_content"],["af_sub5","gclid"]];
 function rd(){try{return JSON.parse(sessionStorage.getItem(SK)||"{}")||{}}catch(_){return {}}}
 function wr(o){try{sessionStorage.setItem(SK,JSON.stringify(o))}catch(_){}}
@@ -783,8 +794,8 @@ try{
   if(has){wr(c);P=c}else{P=rd()}
 }catch(_){P=rd()}
 function v(k){var x=P[k];return x==null?"":String(x)}
-function ads(){return v("utm_source").toLowerCase()==="google"||v("utm_medium").toLowerCase()==="cpc"||!!v("gclid")}
-function subs(u){SUBS.forEach(function(m){if(v(m[1]))u.searchParams.set(m[0],v(m[1]))})}
+function ads(){return v("utm_source").toLowerCase()==="google"||v("utm_medium").toLowerCase()==="cpc"||!!v("gclid")||!!v("gbraid")||!!v("wbraid")}
+function subs(u){SUBS.forEach(function(m){var val=m[0]==="af_sub5"?(v("gclid")||v("gbraid")||v("wbraid")):v(m[1]);if(val)u.searchParams.set(m[0],val)});if(v("gbraid"))u.searchParams.set("gbraid",v("gbraid"));if(v("wbraid"))u.searchParams.set("wbraid",v("wbraid"))}
 function fix(a){
   try{
     if(!a||!a.href)return;
